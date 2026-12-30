@@ -94,8 +94,8 @@
       "semver@>=6.0.0 <6.3.2": "6.3.2",
       "semver@>=7.0.0 <7.8.6": "7.8.6",
       "glob@<14.0.6": "14.0.6",
-      "tar@<8.0.2": "8.0.2",
-      "bigint-buffer": "npm:bigint-buffer-fixed@^1.1.5"
+      "bigint-buffer": "npm:bigint-buffer-fixed@^1.1.5",
+      "tar@<8.1.9": "8.1.12"
     }
   }
 }
